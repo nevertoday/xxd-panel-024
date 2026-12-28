@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-024"
-  short_description: "情绪窗口：让真实的物象穿过一扇窄长的浅色几何色块，像高端品牌的极简海报"
+  short_description: "浅色窄长条·破框构图·品牌型录：让真实的物象穿过一扇窄长的浅色几何色块，像高端品牌的极简海报"
   default_prompt: "Use $xxd-panel-024 to turn my photo into Mood Window artwork."
 
 policy:

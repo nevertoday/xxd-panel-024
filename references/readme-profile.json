@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 024｜Mood Window: turns a photo into a minimal commercial-editorial poster built on one idea, a real subject passing through a geometric mood window: a narrow, restrained, low-saturation colour block — horizontal, vertical or diagonal, chosen by the subject's weight and direction — that the subject, still rendered photographically or in refined realism, enters and partly breaks out of, on a white or pale ground with wide whitespace and faint patterns or water lines, in a pale palette from the photo (misty blue, beige, warm grey, pale gold), with a short title, subtitle, place or state words set horizontally or vertically in small, airy type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-024 or asks for geometric colour-window posters, luxury editorial key visuals or real-object-through-frame designs from a photo.",
-  "short_description": "情绪窗口：让真实的物象穿过一扇窄长的浅色几何色块，像高端品牌的极简海报",
+  "short_description": "浅色窄长条·破框构图·品牌型录：让真实的物象穿过一扇窄长的浅色几何色块，像高端品牌的极简海报",
   "zh-CN": {
-    "name": "情绪窗口",
+    "name": "浅色窄长条·破框构图·品牌型录",
+    "old_name": "情绪窗口",
+    "open": "画里的人和物偏要一半留在框里，一半探出框外。背后压着几何色块或景窗，整张照片就这么穿了出来。",
+    "points": [
+      {
+        "title": "一条斜带串起三个人",
+        "text": "海边水潭那张，原照片里三个人散在礁石和水里。画里拉了一条浅蓝斜带。坐着的人探出上沿，水里和站着的人落在带里。高低错开的三个人都跟斜带搭上了边，散开的三处就收成了一组。",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "跑出竖条的马卡龙",
+        "text": "下午茶那张，浅灰竖条的边切得笔直。白盘子往左探出边界，粉马卡龙也跨过右边界伸出一截。两边各出格一点，甜点就像从窄条里端了出来，离你近了一截。",
+        "sample": "sample-03.jpg"
+      }
+    ],
+    "trick": "新手常把色块写死成居中的方框，把主体严实关在里头。改法是给色块松绑，顺着走势横竖斜着放。再允许局部探出边线，画面就活了。",
+    "trick_prompt": "素白底，顺主体走势放一条低饱和浅色窄色块，横竖斜皆可；保留实拍质感，让主体局部探出边线，配细衬线字。",
+    "when": "有明显走势或者轮廓支棱着的照片：探出枝叶的树、细脚高脚杯、碰杯的果茶，或者看海的背影。",
     "tagline": "让照片里真实的物象穿过一扇窄长的浅色几何窗口，做成一张极简的高级商业海报。",
     "look": "画面里有一块窄长、克制、低饱和的几何色块，方向不固定，横、竖或斜，由主体的重心和走势决定。主体保持真实摄影感或精致写实，进入色块之中，又有一部分越界、伸出或穿过边界，像自然长出来。背景是白色、浅灰或极浅暖色，可以有若隐若现的文化纹样、地形线、水波线或光影轮廓，整体只有一个焦点和大片留白。色块颜色从照片里取，柔化成雾蓝、浅青、米白、淡粉、暖灰或浅金。文字是一个短标题加少量副标题、地点或状态词，横排或竖排，小字号、细字重、字距舒展。",
     "traits": [
