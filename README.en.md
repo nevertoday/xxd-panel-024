@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 024｜Mood Window
+# XXD Panel 024｜Pale Narrow Strip · Frame-Breaking Composition · Lookbook
 
 **Lets a real subject from your photo pass through one narrow, pale geometric window, as a minimal high-end commercial poster.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+People and objects here refuse to stay put, sitting half inside and half outside the frame. Backed by a geometric colour block or inset window, the photo breaks right out of it.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090415726813393008"><img src="./assets/examples/sample-01.jpg" alt="One diagonal band links three people"></a><br><strong>One diagonal band links three people</strong><br>In the coastal pool poster, the original photo has three people scattered across the rocks and the water. The design stretches a pale blue diagonal band across them. The sitting person breaks out above the top edge, while the person in the water stays inside the band and the standing person's feet sit just below the bottom edge. Because all three are at different heights and each meets the band, three scattered spots come together as one group.</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090415726813393008"><img src="./assets/examples/sample-03.jpg" alt="A macaron escaping the vertical strip"></a><br><strong>A macaron escaping the vertical strip</strong><br>In the afternoon tea poster, the pale grey vertical strip is cut with straight, sharp edges. The white plate pokes out past the left edge, and the pink macaron extends past the right. With a little extending past each side, the desserts feel served straight out of the narrow strip, noticeably closer to you.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Beginners often prompt the colour block as a rigid centred box and seal the whole subject inside it. Loosen it up instead: run it horizontally, vertically, or diagonally to follow the flow of the image. Once you let part of the subject break the frame, the layout comes alive.
+
+Copy this line:
+
+> Plain white background. Place a narrow, low-saturation pale colour block following the subject's flow, set horizontally, vertically, or diagonally. Keep the realistic photographic texture, let part of the subject break past the edge in a frame-breaking composition, and pair with thin serif type.
+
+**When to use it:** Photos with a clear flow or outlines with parts sticking out: a tree with reaching branches and leaves, thin-stemmed glasses, clinking fruit teas, or someone seen from behind looking out at the sea.
+
+**Formerly:** Mood Window<br>**Keywords:** Photographic subject · Narrow window · Adaptive direction · Commercial editorial · Eastern whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 024 prompt.
 
-- **What it looks like:** The picture holds one narrow, restrained, low-saturation geometric colour block whose direction is not fixed: horizontal, vertical or diagonal, decided by the subject's weight and direction. The subject stays photographic or finely realistic, sits inside the block and partly breaks out, reaches past or passes through its edge, as if growing there naturally. The ground is white, pale grey or a very light warm tone, sometimes with faint cultural patterns, contour lines, water lines or traces of light, with a single focus and wide whitespace. The block's colour comes from the photo, softened to misty blue, pale teal, beige, light pink, warm grey or pale gold. Text is a short title with a little subtitle, place or state words, horizontal or vertical, in small, light, widely spaced type.
-- **Keywords:** Photographic subject · Narrow window · Adaptive direction · Commercial editorial · Eastern whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

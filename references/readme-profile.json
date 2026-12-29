@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 024｜Mood Window: turns a photo into a minimal commercial-editorial poster built on one idea, a real subject passing through a geometric mood window: a narrow, restrained, low-saturation colour block — horizontal, vertical or diagonal, chosen by the subject's weight and direction — that the subject, still rendered photographically or in refined realism, enters and partly breaks out of, on a white or pale ground with wide whitespace and faint patterns or water lines, in a pale palette from the photo (misty blue, beige, warm grey, pale gold), with a short title, subtitle, place or state words set horizontally or vertically in small, airy type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-024 or asks for geometric colour-window posters, luxury editorial key visuals or real-object-through-frame designs from a photo.",
+  "skill_description": "XXD Panel 024｜Pale Narrow Strip: turns a photo into a minimal commercial-editorial poster built on one idea, a real subject passing through a geometric mood window: a narrow, restrained, low-saturation colour block — horizontal, vertical or diagonal, chosen by the subject's weight and direction — that the subject, still rendered photographically or in refined realism, enters and partly breaks out of, on a white or pale ground with wide whitespace and faint patterns or water lines, in a pale palette from the photo (misty blue, beige, warm grey, pale gold), with a short title, subtitle, place or state words set horizontally or vertically in small, airy type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-024 or asks for geometric colour-window posters, luxury editorial key visuals or real-object-through-frame designs from a photo.",
   "short_description": "浅色窄长条·破框构图·品牌型录：让真实的物象穿过一扇窄长的浅色几何色块，像高端品牌的极简海报",
   "zh-CN": {
     "name": "浅色窄长条·破框构图·品牌型录",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Mood Window",
+    "name": "Pale Narrow Strip · Frame-Breaking Composition · Lookbook",
+    "old_name": "Mood Window",
+    "open": "People and objects here refuse to stay put, sitting half inside and half outside the frame. Backed by a geometric colour block or inset window, the photo breaks right out of it.",
+    "points": [
+      {
+        "title": "One diagonal band links three people",
+        "text": "In the coastal pool poster, the original photo has three people scattered across the rocks and the water. The design stretches a pale blue diagonal band across them. The sitting person breaks out above the top edge, while the person in the water stays inside the band and the standing person's feet sit just below the bottom edge. Because all three are at different heights and each meets the band, three scattered spots come together as one group.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "A macaron escaping the vertical strip",
+        "text": "In the afternoon tea poster, the pale grey vertical strip is cut with straight, sharp edges. The white plate pokes out past the left edge, and the pink macaron extends past the right. With a little extending past each side, the desserts feel served straight out of the narrow strip, noticeably closer to you.",
+        "sample": "sample-03.jpg"
+      }
+    ],
+    "trick": "Beginners often prompt the colour block as a rigid centred box and seal the whole subject inside it. Loosen it up instead: run it horizontally, vertically, or diagonally to follow the flow of the image. Once you let part of the subject break the frame, the layout comes alive.",
+    "trick_prompt": "Plain white background. Place a narrow, low-saturation pale colour block following the subject's flow, set horizontally, vertically, or diagonally. Keep the realistic photographic texture, let part of the subject break past the edge in a frame-breaking composition, and pair with thin serif type.",
+    "when": "Photos with a clear flow or outlines with parts sticking out: a tree with reaching branches and leaves, thin-stemmed glasses, clinking fruit teas, or someone seen from behind looking out at the sea.",
     "tagline": "Lets a real subject from your photo pass through one narrow, pale geometric window, as a minimal high-end commercial poster.",
     "look": "The picture holds one narrow, restrained, low-saturation geometric colour block whose direction is not fixed: horizontal, vertical or diagonal, decided by the subject's weight and direction. The subject stays photographic or finely realistic, sits inside the block and partly breaks out, reaches past or passes through its edge, as if growing there naturally. The ground is white, pale grey or a very light warm tone, sometimes with faint cultural patterns, contour lines, water lines or traces of light, with a single focus and wide whitespace. The block's colour comes from the photo, softened to misty blue, pale teal, beige, light pink, warm grey or pale gold. Text is a short title with a little subtitle, place or state words, horizontal or vertical, in small, light, widely spaced type.",
     "traits": [
@@ -63,14 +80,31 @@
     ]
   },
   "ja": {
-    "name": "感情の窓",
-    "tagline": "写真の中の本物の被写体を、細長い淡い色の幾何学の窓に通し、ミニマルな上質の広告ポスターにします。",
+    "name": "淡色の細長い帯・枠からはみ出す構図・ブランドカタログ",
+    "old_name": "感情の窓",
+    "open": "絵の中の人やものが、半分は枠の中に残り、半分はあえて枠からはみ出しています。後ろに幾何学的な色面や窓状の枠が置かれていて、被写体が写真ごと手前へ飛び出してきます。",
+    "points": [
+      {
+        "title": "1本の斜めの帯がつなぐ3人",
+        "text": "海辺の潮だまりの1枚は、元の写真だと3人が岩場と水の中に散らばっています。仕上がった絵には、淡い水色の斜めの帯を1本通してあります。座っている人は上の辺からはみ出し、水の中にいる人と立っている人は帯の中に収まっています。高さの違う3人がみんなこの帯にかかっているので、バラバラだった3か所が1つのグループにまとまっています。",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "縦の帯からはみ出すマカロン",
+        "text": "アフタヌーンティーの1枚は、淡いグレーの縦の帯の縁がまっすぐ切られています。白いお皿は左の縁からはみ出し、ピンクのマカロンも右の縁をまたいで少し外に出ています。左右に少しずつはみ出ているので、お菓子が細い帯の中から差し出されたように見え、ぐっと手前に近づいて感じられます。",
+        "sample": "sample-03.jpg"
+      }
+    ],
+    "trick": "初心者は色面を真ん中の四角い枠に決め打ちして、被写体をきっちり中に閉じ込めがちです。そこを変えるコツは、色面のしばりをほどいて、被写体の流れに沿って横・縦・斜めの好きな向きに置くことです。そのうえで一部が枠からはみ出すのを許すと、絵が一気に生き生きしてきます。",
+    "trick_prompt": "無地の白背景。被写体の流れに沿って、低彩度で淡色の細長い帯状の色面を1本置く（横・縦・斜めのどれでもよい）。リアルな写真の質感を残し、被写体の一部を帯の縁からはみ出させ、細いセリフ体の文字を添える。",
+    "when": "はっきりした流れや、外へ張り出した輪郭がある写真に向いています。枝葉が伸びた木、脚の細いグラス、グラスを合わせるフルーツティー、海を眺める後ろ姿などです。",
+    "tagline": "写真の中のリアルな被写体が淡色の細長い幾何学的な窓からはみ出す、ミニマルで洗練された商業ポスターに仕上げます。",
     "look": "画面には細長く控えめで低彩度の幾何学的な色面が一つあり、向きは決まっていません。横、縦、斜めのどれにするかは、主役の重心と流れで決めます。主役は写真らしさや精緻な写実を保ったまま色面の中に入り、一部は境界を越え、はみ出し、突き抜けて、自然に生えてきたように見えます。地は白、淡いグレー、ごく淡い暖色で、かすかな文化的な文様、等高線、水の波線、光の輪郭が入ることもあり、焦点は一つ、余白は大きくとります。色面の色は写真から取り、霧のブルー、淡い青緑、ベージュ、淡いピンク、ウォームグレー、淡い金にやわらげます。文字は短いタイトルに少しのサブタイトル、地名、状態語を添え、横組みか縦組みで、小さく細く字間を広くとります。",
     "traits": [
-      "写真の主役",
+      "実写の被写体",
       "細長い窓",
-      "向きは自在",
-      "広告と編集",
+      "流れに沿う向き",
+      "商業・エディトリアル",
       "東洋の余白"
     ],
     "good": [
@@ -85,14 +119,31 @@
     ]
   },
   "ko": {
-    "name": "감정의 창",
-    "tagline": "사진 속 실제 대상이 가늘고 긴 연한 기하학 창을 통과하게 하여, 미니멀한 고급 광고 포스터로 만듭니다.",
+    "name": "옅은 띠 · 프레임을 벗어나는 구도 · 브랜드 카탈로그",
+    "old_name": "감정의 창",
+    "open": "그림 속 사람과 사물이 굳이 반은 프레임 안에 남고, 반은 밖으로 벗어나요. 뒤에는 기하학 색면이나 장면을 담은 배경 창을 두니 사진 전체가 그대로 앞으로 뚫고 나와요.",
+    "points": [
+      {
+        "title": "사선 띠 하나로 묶은 세 사람",
+        "text": "바닷가 물웅덩이 그림을 보면, 원본 사진에는 세 사람이 바위와 물속에 흩어져 있어요. 그림에서는 옅은 파란색 사선 띠를 길게 깔았어요. 앉아 있는 사람은 위쪽 경계 밖으로 벗어나 있고, 물속에 있는 사람과 서 있는 사람은 띠 안에 들어와 있어요. 높낮이가 다른 세 사람이 모두 사선 띠와 이어져 있어서, 따로 놀던 세 곳이 한 묶음으로 정돈돼요.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "세로 띠 밖으로 나온 마카롱",
+        "text": "애프터눈 티 그림은 옅은 회색 세로 띠의 양옆 경계가 반듯하게 잘려 있어요. 흰 접시는 왼쪽 경계 밖으로 벗어나 있고, 분홍색 마카롱도 오른쪽 경계를 넘어 밖으로 나와 있어요. 양쪽이 조금씩 프레임을 벗어나니까, 디저트를 좁은 띠 밖으로 그대로 내온 것처럼 한결 가깝게 느껴져요.",
+        "sample": "sample-03.jpg"
+      }
+    ],
+    "trick": "처음에는 색면을 가운데 네모로 못 박아 두고, 피사체를 그 안에 꽉 가두기 쉬워요. 대신 색면을 자유롭게 풀어 주고, 피사체의 흐름을 따라 가로, 세로, 사선으로 놓아 보세요. 거기에 일부만 경계선 밖으로 벗어나게 두면 그림이 금방 살아나요.",
+    "trick_prompt": "깨끗한 흰색 배경, 주 피사체 흐름을 따라 저채도의 옅고 좁은 색면 하나 배치(가로, 세로, 사선 가능), 사실적인 사진 질감 유지, 주 피사체 일부가 경계선 밖으로 벗어나게 구성, 가는 세리프체 글씨 조합.",
+    "when": "흐름이 뚜렷하거나 윤곽이 바깥으로 도드라진 사진에 잘 어울려요. 가지와 잎이 뻗은 나무, 다리가 가는 높은 유리잔, 건배하며 부딪치는 과일차 잔, 바다를 바라보는 뒷모습 같은 사진이요.",
+    "tagline": "사진 속 실제 피사체가 옅은 색의 좁고 긴 기하학적 배경 창을 가로지르는 미니멀한 고급 상업 포스터를 만듭니다.",
     "look": "화면에는 가늘고 길며 절제된 저채도 기하학 색면 하나가 있고, 방향은 정해져 있지 않습니다. 가로, 세로, 사선 중 무엇으로 할지는 주인공의 무게중심과 흐름이 정합니다. 주인공은 사진다운 느낌이나 정교한 사실감을 유지한 채 색면 안으로 들어가고, 일부는 경계를 넘거나 뻗어 나오거나 뚫고 지나가 자연스럽게 자라난 듯 보입니다. 바탕은 흰색, 연회색, 아주 옅은 따뜻한 색이며, 희미한 전통 문양, 등고선, 물결선, 빛의 윤곽이 들어가기도 하고, 초점은 하나, 여백은 넓습니다. 색면의 색은 사진에서 가져와 안개 파랑, 연한 청록, 베이지, 연분홍, 웜 그레이, 연한 금색으로 부드럽게 만듭니다. 글자는 짧은 제목에 약간의 부제, 장소, 상태어를 더하며, 가로나 세로로 작고 가늘게, 자간을 넉넉히 둡니다.",
     "traits": [
-      "사진 주인공",
-      "가늘고 긴 창",
-      "방향 자유",
-      "상업 편집",
+      "실사 피사체",
+      "좁고 긴 배경 창",
+      "흐름에 맞춘 방향",
+      "상업 에디토리얼",
       "동양적 여백"
     ],
     "good": [
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "نافذة المشاعر",
-    "tagline": "يجعل عنصراً حقيقياً من صورتك يعبر نافذة هندسية ضيقة فاتحة، في ملصق تجاري راقٍ بسيط.",
+    "name": "شريط ضيق فاتح · تكوين يخترق الإطار · كتالوج علامة تجارية",
+    "old_name": "نافذة المشاعر",
+    "open": "في هذه التصاميم، يبقى نصف ما في الصورة من أشخاص وأشياء داخل الإطار، ويخترقه النصف الآخر إلى الخارج. خلفها كتلة لونية هندسية أو نافذة، فتبدو الصورة كأنها تخرج منها.",
+    "points": [
+      {
+        "title": "شريط مائل يجمع ثلاثة أشخاص",
+        "text": "في صورة البركة الساحلية، يتفرق ثلاثة أشخاص بين الصخور والماء في الأصل. أما في التصميم، فيمتد شريط مائل بلون أزرق فاتح. يخترق الشخص الجالس الحافة العلوية للشريط إلى الخارج، بينما يبقى الشخص الموجود في الماء والشخص الواقف داخل الشريط. يرتبط الأشخاص الثلاثة المتفاوتون في الارتفاع جميعاً بهذا الشريط، فتتحوّل النقاط الثلاث المتفرقة إلى مجموعة واحدة.",
+        "sample": "sample-01.jpg"
+      },
+      {
+        "title": "ماكارون يخترق الشريط الرأسي",
+        "text": "في صورة شاي بعد الظهر، يمتد شريط رأسي بلون رمادي فاتح بحافتين مقطوعتين باستقامة تامة. يخترق الطبق الأبيض حافته اليسرى إلى الخارج، كما يعبر الماكارون الوردي حافته اليمنى ويمتد خارجها قليلاً. ومع خروج جزء صغير من كل جانب، تبدو الحلوى كأنها تُقدَّم من داخل الشريط الضيق، فتصبح أقرب إليك.",
+        "sample": "sample-03.jpg"
+      }
+    ],
+    "trick": "كثيراً ما يحصر المبتدئون الكتلة اللونية في مربع يتوسط الصفحة، فيحبسون الموضوع كاملاً داخله. الحل أن تحرّر الكتلة وتضعها أفقياً أو رأسياً أو مائلاً، بحسب اتجاه الموضوع. وحين تسمح لجزء منه باختراق حدودها، تدبّ الحياة في التكوين.",
+    "trick_prompt": "خلفية بيضاء صافية، وكتلة لونية واحدة ضيقة وفاتحة ومنخفضة التشبع توضع وفق اتجاه الموضوع، أفقياً أو رأسياً أو مائلاً؛ مع الحفاظ على الملمس الفوتوغرافي الواقعي، وترك جزء من الموضوع يخترق حدودها، وإضافة نص بخط مذيّل رفيع.",
+    "when": "الصور التي لها اتجاه واضح أو خطوط خارجية بارزة: شجرة بأغصان وأوراق ممتدة، أو كأس بساق رفيعة، أو كأسان من شاي الفواكه تتلامسان، أو شخص يُرى من الخلف وهو ينظر إلى البحر.",
+    "tagline": "تخترق العناصر الواقعية في الصورة نافذة هندسية ضيقة وطويلة بلون فاتح، فيتكوّن ملصق تجاري راقٍ وبالغ البساطة.",
     "look": "في التصميم مساحة لونية هندسية واحدة ضيقة طويلة هادئة قليلة التشبع، لا اتجاه ثابت لها: أفقية أو عمودية أو مائلة، يحددها ثقل العنصر واتجاهه. يبقى العنصر فوتوغرافياً أو واقعياً بدقة، فيدخل المساحة ويتجاوز جزء منه حدها أو يمتد خارجها أو يعبرها، كأنه نما هناك طبيعياً. الأرضية بيضاء أو رمادية فاتحة أو دافئة فاتحة جداً، وقد تحمل زخارف ثقافية باهتة أو خطوط تضاريس أو خطوط ماء أو آثار ضوء، مع بؤرة واحدة وفراغ واسع. يُؤخذ لون المساحة من الصورة ويُليَّن إلى الأزرق الضبابي أو الفيروزي الباهت أو البيج أو الوردي الفاتح أو الرمادي الدافئ أو الذهبي الباهت. النص عنوان قصير مع قليل من العنوان الفرعي أو المكان أو كلمات الحالة، أفقياً أو عمودياً، بحروف صغيرة خفيفة متباعدة.",
     "traits": [
-      "عنصر فوتوغرافي",
-      "نافذة ضيقة",
-      "اتجاه متكيّف",
-      "تحرير تجاري",
-      "فراغ شرقي"
+      "موضوع فوتوغرافي",
+      "نافذة ضيقة وطويلة",
+      "اتجاه متكيّف مع الموضوع",
+      "أسلوب تجاري تحريري",
+      "مساحة بيضاء بطابع شرق آسيوي"
     ],
     "good": [
       "شيء واحد له ملمس: غصن زهرة، مزهرية خزفية، زجاجة عطر، فنجان شاي",
